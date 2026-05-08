@@ -62,3 +62,36 @@ const toggleReadStatus = <T extends Book> (myBook:T) => {
 }
 
 
+
+// problem 6 
+
+class Person {
+  name: string;
+  age: number;
+
+  constructor (name: string, age: number){
+    this.name = name;
+    this.age  = age;
+  }
+}
+
+class Student extends Person {
+  grade: string;
+  
+  constructor(name: string, age: number, grade: string) {
+    super(name, age);
+    this.grade = grade;
+  }
+
+  //"Name: Alice, Age: 20, Grade: A";
+  getDetails() : string {
+    return `Name: ${this.name}, Age: ${this.age}, Grade: ${this.grade}`;
+  }
+}
+
+
+// problem 7
+
+function getIntersection(arr1: number[], arr2: number[]): number[]{
+  return arr1.filter((num) => arr2.includes(num));
+}
