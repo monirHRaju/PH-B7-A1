@@ -42,3 +42,23 @@ const user =
 const getProperty = <T>(obj:T, key: keyof T  ) => {
 return obj[key]
 }
+
+
+
+// Problem 5:
+interface Book {
+    title : string;
+    author : string;
+    publishedYear : number;
+}
+
+const myBook = { title: "TypeScript Guide", author: "Jane Doe", publishedYear: 2024 };
+
+const toggleReadStatus = <T extends Book> (myBook:T) => {
+    return {
+        ...myBook,
+        isRead: true
+    }
+}
+
+
